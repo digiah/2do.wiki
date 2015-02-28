@@ -1,1 +1,1 @@
-Comparative StoragePricing (StoragePricing) : Amazon, Dropbox, Google, UH.
+Comparative [[storage pricing|StoragePricing]]: Amazon, Dropbox, Google, UH.
