@@ -12,18 +12,11 @@ Need help here! write what you think will be most useful to new people.
 
 
 ###Working with Git for development
-There are [some reasons not to use git for humanities work](http://chronicle.com/blogs/profhacker/the-limitations-of-github-for-writers), and there are other options we are exploring ([#3](https://github.com/digiah/2do/issues/3), [#5](https://github.com/digiah/2do/issues/5), [#6](https://github.com/digiah/2do/issues/6), [#7](https://github.com/digiah/2do/issues/7), [#8](https://github.com/digiah/2do/issues/8), and [#9](https://github.com/digiah/2do/issues/71) for now), but the "issues" and the "wiki" functions are helpful.  If you decide to learn the inner workings of git, then continue on, but generally there is no need to -- until you need to.  
-Getting the basic idea of software development can be done numerous ways.  On is [the vernerable](https://guides.github.com/activities/hello-world/) exercise done git-style.  
-Git is a program that you install.   Then you can get (clone) git repositories like this one to work with, work on them,  commit the changes on your local copy, and push them back to be merged into the codebase online that everyone in Digiah has access to.  All changes are kept track of online and can be reverted.  
+There are [some reasons not to use git for humanities work](http://chronicle.com/blogs/profhacker/the-limitations-of-github-for-writers), and there are other options we are exploring ([#3](https://github.com/digiah/2do/issues/3), [#5](https://github.com/digiah/2do/issues/5), [#6](https://github.com/digiah/2do/issues/6), [#7](https://github.com/digiah/2do/issues/7), [#8](https://github.com/digiah/2do/issues/8), and [#9](https://github.com/digiah/2do/issues/71) for now), but the "issues" and the "wiki" functions are helpful.  If you decide to learn the inner workings of git, then continue on, but generally there is no need to -- until you need to.
+  
+Getting the basic idea of software development can be done numerous ways.  On is [the vernerable Hello World](https://guides.github.com/activities/hello-world/) exercise done git-style. Git is a program that you install to work with repositories on Github collaboratively.   You get (clone) git repositories like this one to work with on your own computer, work on them,  commit the changes on your local copy, and push them back to be merged into the codebase online that everyone in Digiah has access to.  All changes are kept track of online and can be reverted. It is set up to keep track of multiple versions with multiple people working on them.   
 
 I found the [Git Workflow visualization helpful](https://guides.github.com/introduction/flow/index.html).  The [Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) is a handy way to remember the basics.  It is part of the [Git Training Kit](https://training.github.com/kit/).  There are also open-access [git classes](https://training.github.com/classes/).  
-
-There are two built-in universal gui tools that will run on any platform from the command line:
-
-    gitk 
-opens the repository browser
-and 
-    git gui 
-opens the single repo view useful for commits.  
+ 
 
 
