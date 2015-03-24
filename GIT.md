@@ -3,6 +3,8 @@ The main thing most A&H people will want first is the "issues" section of the 2D
 
 The @USERNAME function is helpful.  use @ and someone's username to draw their attention to a comment.
 
+We would really like help from the whole team on issues.  Many of them are A&H rather than technical issues, such as how to write collaboratively [#87](https://github.com/digiah/2do/issues/87).  One way to find stuff where we could use your help is to check the tags, particulrarly for "discuss", "help wanted" and sometimes "question".  Another is to filter the issues by milestone.  Many of the more philosophical items are under the "blue Sky" milestone.
+
 
 Need help here! write what you think will be most useful to new people.
 
@@ -18,5 +20,4 @@ Getting the basic idea of software development can be done numerous ways.  On is
 
 I found the [Git Workflow visualization helpful](https://guides.github.com/introduction/flow/index.html).  The [Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) is a handy way to remember the basics.  It is part of the [Git Training Kit](https://training.github.com/kit/).  There are also open-access [git classes](https://training.github.com/classes/).  
  
-
 
