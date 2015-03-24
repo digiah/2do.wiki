@@ -1,15 +1,19 @@
-###The Web site
-If you go to the [root GitHub page](https://github.com/), you can see all your issues together rather than by repo.  Another way to stay on top of all the issues is to check your github mail up at the top right corner.
+#### Issues 
+The main thing most A&H people will want first is the "issues" section of the 2Do repository or another repo they are working on.  Once you are in a particular repository, say 2Do, the issues tab is on the row of tabs on the right hand side of the page (where the wiki tab also resides).  Issues are searchable.  They are also writable, and you can start a new one if you don't see what you are looking for.  If you go to the [root GitHub page](https://github.com/) after signing in, you can see all your issues together rather than by repo.  Another way to stay on top of all the issues is to check your github mail up at the top right corner. 
 
-#### Issues (2 do)
 The @USERNAME function is helpful.  use @ and someone's username to draw their attention to a comment.
+
+
+Need help here! write what you think will be most useful to new people.
+
 
 ###Gists
 [Gists](https://gist.github.com/) are little repos that are used to jot down ideas, store code, or whatever.  [Here](https://help.github.com/articles/creating-gists/) is how to create one.  You can get to your gists by clicking on "gists" at the top of many pages. They are automatically github repos with comment areas and can be public or secret. If you are not logged in they are anonymous. Secret gists aren't private. If you send the URL of a secret gist to a friend, they'll be able to see it. However, if someone you don't know discovers the URL, they'll also be able to see your gist.  [Here](https://gist.github.com/rcrath/9444c44198fcaf289f18) is a secret gist that you can read.  If you read this would you please make a comment on it or edit it so that I know it works?  Gist supports [mapping GeoJSON files](https://help.github.com/articles/mapping-geojson-files-on-github). These maps are also displayed in embedded gists, so you can easily share and embed maps.
 
-
-###Working with Git
-Git is a program that you install.  Then you can get (clone) git repositories with it, work on them,  commit the changes on your local copy, and push them back to be merged into the codebase online that everyone in Digiah has access to.  All changes are kept track of online and can be reverted.
+There are [some reasons not to use git for humanities work](http://chronicle.com/blogs/profhacker/the-limitations-of-github-for-writers), and there are other options we are exploring (#3, #5, #6, #8, and #9 for now), but the "issues" and the "wiki" functions are helpful.  If you decide to learn the inner workings of git, then continue on, but generally there is no need to -- until you need to.  
+###Working with Git for development
+Getting the basic idea of software development can be done numerous ways.  On is [the vernerable](https://guides.github.com/activities/hello-world/) exercise done git-style.  
+Git is a program that you install.   Then you can get (clone) git repositories like this one to work with, work on them,  commit the changes on your local copy, and push them back to be merged into the codebase online that everyone in Digiah has access to.  All changes are kept track of online and can be reverted.  
 
 I found the [Git Workflow visualization helpful](https://guides.github.com/introduction/flow/index.html).  The [Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) is a handy way to remember the basics.  It is part of the [Git Training Kit](https://training.github.com/kit/).  There are also open-access [git classes](https://training.github.com/classes/).  
 
