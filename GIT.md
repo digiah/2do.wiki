@@ -1,10 +1,11 @@
 #### Issues 
-The main thing most A&H people will want first is the "issues" section of the 2Do repository or another repo they are working on.  Once you are in a particular repository, say 2Do, the issues tab is on the row of tabs on the right hand side of the page (where the wiki tab also resides).  Since you are in the 2Do repository wiki right now, you should see the row of tabs on the right of this page.  Issues is the second from the top.  Issues are searchable.  They are also writable, and you can start a new one if you don't see what you are looking for.  If you go to the [root GitHub page](https://github.com/) after signing in, you can see all your issues together rather than by repo.  Another way to stay on top of all the issues is to check your github mail up at the top right corner. 
+The main thing most A&H people will want first is the "issues" section of the 2Do repository or another repo they are working on.  Issues are for discussion and tracking of projects.  Once you are in a particular repository, say 2Do, the issues tab is on the row of tabs on the right hand side of the page (where the wiki tab also resides).  Since you are in the 2Do repository wiki right now, you should see the row of tabs on the right of this page.  Issues is the second from the top.  Issues are searchable.  They are also writable, and you can start a new one if you don't see what you are looking for.  If you go to the [root GitHub page](https://github.com/) after signing in, you can see all your issues together rather than by repo.  Another way to stay on top of all the issues is to check your github mail up at the top right corner. 
 
 The @USERNAME function is helpful.  use @ and someone's username to draw their attention to a comment.
 
 We would really like help from the whole team on issues.  Many of them are A&H rather than technical issues, such as how to write collaboratively [#87](https://github.com/digiah/2do/issues/87).  One way to find stuff where we could use your help is to check the tags, particulrarly for "discuss", "help wanted" and sometimes "question".  Another is to filter the issues by milestone.  Many of the more philosophical items are under the "blue Sky" milestone.
 
+Although having a bunch of unrelated issues open looks confusing, there are ways to manage efficiently.  One I am trying out is waffle.io.  Plz try out https://waffle.io/digiah/2do for managing workflow visually.  The other is to search/filter for the issue you are looking for rather than browse for it.  Use a search term for a specific project, or use the drop-down tag and milestone filters.  
 
 Need help here! write what you think will be most useful to new people.
 
@@ -20,4 +21,3 @@ Getting the basic idea of software development can be done numerous ways.  On is
 
 I found the [Git Workflow visualization helpful](https://guides.github.com/introduction/flow/index.html).  The [Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) is a handy way to remember the basics.  It is part of the [Git Training Kit](https://training.github.com/kit/).  There are also open-access [git classes](https://training.github.com/classes/).  
  
-
