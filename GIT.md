@@ -1,4 +1,4 @@
-#### Issues 
+####Issues 
 The main thing most A&H people will want first is the "issues" section of the 2Do repository or another repo they are working on.  Issues are for discussion and tracking of projects.  Once you are in a particular repository, say 2Do, the issues tab is on the row of tabs on the right hand side of the page (where the wiki tab also resides).  Since you are in the 2Do repository wiki right now, you should see the row of tabs on the right of this page.  Issues is the second from the top.  Issues are searchable.  They are also writable, and you can start a new one if you don't see what you are looking for.  If you go to the [root GitHub page](https://github.com/) after signing in, you can see all your issues together rather than by repo.  Another way to stay on top of all the issues is to check your github mail up at the top right corner. 
 
 The @USERNAME function is helpful.  use @ and someone's username to draw their attention to a comment.
@@ -10,7 +10,7 @@ Although having a bunch of unrelated issues open looks confusing, there are ways
 Need help here! write what you think will be most useful to new people.
 
 ###EMail Notifications and other settings.
-CLick on the settings for your account (the gear logo at the top right of this page, next to your username) and choose notification center to adjust the email settings if you do not want to be notifies of updates.  While you are there, take a look through the other settings.  They are all pretty self-explanatory.
+Click on the settings for your account (the gear logo at the top right of this page, next to your username) and choose notification center to adjust the email settings if you do not want to be notifies of updates.  While you are there, take a look through the other settings.  They are all pretty self-explanatory.
 
 ###Markdown
 Git uses a simple wiki formatting language called markdown.  If you click on the edit button for the wiki you can see what it looks like.  Any time you are working on text on github (such as in issues, or on the wiki) you can format text using markdown. Click on the question mark while in edit mode for a list of the formatting tags.
