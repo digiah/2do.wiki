@@ -9,6 +9,9 @@ Although having a bunch of unrelated issues open looks confusing, there are ways
 
 Need help here! write what you think will be most useful to new people.
 
+###EMail Notifications and other settings.
+CLick on the settings for your account (the gear logo at the top right of this page, next to your username) and choose notification center to adjust the email settings if you do not want to be notifies of updates.  While you are there, take a look through the other settings.  They are all pretty self-explanatory.
+
 ###Markdown
 Git uses a simple wiki formatting language called markdown.  If you click on the edit button for the wiki you can see what it looks like.  Any time you are working on text on github (such as in issues, or on the wiki) you can format text using markdown. Click on the question mark while in edit mode for a list of the formatting tags.
 
