@@ -20,7 +20,7 @@ We would really like help from the whole team on issues.  Many of them are A&H r
 
 Although having a bunch of unrelated issues open can look confusing at first, there are ways to manage efficiently.  Search/filter for the issue you are looking for rather than browsing for it.  Use a search term for a specific project, or use the drop-down tag and milestone filters.  If you are looking for something that needs to be done, just search for open issues.  
 
-We need help here on the wiki too. You can edit the wiki if you are a Digiah group member (see above) and it would be great if you would write what you think will be most useful to new people. If you are shy about that (don't be!) or don't want to be a member of the digiah group then put it as a comment to issue #126 and we can sort it out together.  All you need is a github account for that.
+We need help here on the wiki too. You can edit the wiki if you are a Digiah group member (see above) and it would be great if you would write what you think will be most useful to new people. If you are shy about that (don't be!) or don't want to be a member of the digiah group then put it as a comment to [issue #126](https://github.com/digiah/2do/issues/126) and we can sort it out together.  All you need is a github account for that.
 
 ###EMail Notifications and other settings.
 Click on the settings for your account (the gear logo at the top right of this page, next to your username) and choose "notification center" to adjust the email settings if you do not want to be notified of updates.  While you are there, take a look through the other settings.  They are all pretty self-explanatory.
