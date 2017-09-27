@@ -1,4 +1,5 @@
 ####GIT and the DIGITAL A&H Initiatve
+
 Welcome to the University of Hawaiʿi Digital Arts and Humanities Inititiative (DAHI) user guide.  If you have tripped across this other than by joining, you can find out about the inititiative [here](http://dahi.manoa.hawaii.edu).  We are open to anyone with an interest.  You do not need to be at UH, though most of us are.  You can be associated with any department (or none), not just A&H.  We have besides A&H, people from the UH administration, the UH Press, the local community, other UH campuses Computer Science, Library and information science, communications, social sciences, and more.  
 
 Most of our planning and development takes place here on github, which can appear intimidating and wonky at first.  We use a specific part of it, the issues section, to do most of our planning though, and that does not involve any coding or tech skills at all.  Everything you need to get up and running on github issues is on this page.  
