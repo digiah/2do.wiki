@@ -1,4 +1,4 @@
-####GIT and the DIGITAL A&H Initiatve
+#### GIT and the DIGITAL A&H Initiatve
 
 Welcome to the University of Hawaiʿi Digital Arts and Humanities Inititiative (DAHI) user guide.  If you have tripped across this other than by joining, you can find out about the inititiative [here](http://dahi.manoa.hawaii.edu).  We are open to anyone with an interest.  You do not need to be at UH, though most of us are.  You can be associated with any department (or none), not just A&H.  We have besides A&H, people from the UH administration, the UH Press, the local community, other UH campuses Computer Science, Library and information science, communications, social sciences, and more.  
 
